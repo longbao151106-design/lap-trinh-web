@@ -15,7 +15,7 @@ namespace TraSuaMoc.Controllers
         public ActionResult Index()
         {
             var orders = Db.Orders.Where(x => x.CustomerId == CustomerId).OrderByDescending(x => x.CreatedAt).ToList();
-            ViewBag.TotalSpent = Services.OrderStatisticsService.TotalSpent(Db.Database.Connection.ConnectionString, CustomerId);
+            ViewBag.TotalSpent = Services.OrderStatisticsService.TotalSpent(System.Configuration.ConfigurationManager.ConnectionStrings["TeaContext"].ConnectionString, CustomerId);
             return View(orders);
         }
     }

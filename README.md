@@ -102,6 +102,6 @@ Bài kiểm tra tạo một hóa đơn mô phỏng cho tài khoản demo, không
 
 ## Bàn giao
 
-Đây là source **bản v5** đã chốt: giao diện kem–xanh, nền trang có họa tiết nhẹ, ảnh chụp sản phẩm và đầy đủ luồng đặt hàng theo yêu cầu. Website chưa triển khai lên host khoa; việc lưu source trên GitHub không tự đưa website lên Internet.
+Đây là source **bản v5** đã chốt: giao diện kem–xanh, nền trang có họa tiết nhẹ, ảnh chụp sản phẩm và đầy đủ luồng đặt hàng theo yêu cầu. Website đã được triển khai lên host khoa tại https://2400003600.kcntt.edu.vn. Bản cấu hình trong kho mã nguồn dùng SQL Server trên máy cá nhân; thông tin đăng nhập host được quản lý riêng.
 
 Xem `docs/Hosting.md` khi có thông tin host. `.gitignore` loại trừ tệp IDE/build, thông tin riêng và thư mục công cụ không thuộc ứng dụng. Không đưa `bin/`, `obj/`, `.vs/`, `.env` hoặc thông tin đăng nhập hosting lên GitHub.
